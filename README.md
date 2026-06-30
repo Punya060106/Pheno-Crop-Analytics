@@ -1,0 +1,1 @@
+An AI-driven platform for automated crop type classification, phenological mapping, and moisture stress detection. By fusing multi-source optical and microwave data with machine learning, it provides scalable insights for precision agriculture, yield forecasting, and actionable irrigation management.
